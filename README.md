@@ -20,17 +20,21 @@
 - 🎤 I give **internal talks on n8n** and workflow automation.
 - 🎓 B.Sc. in Computer Science at **UNIVALI** (expected 2027).
 
+
 ## 🛠️ What I work with
 
-- **Backend:** C# / .NET (ASP.NET Core) · Python · Node.js
-- **Frontend:** React · TypeScript · Vite
-- **Automation & AI:** RPA · n8n · LLM integrations (Anthropic, OpenAI, Ollama) · ML with scikit-learn
-- **Infra & DevOps:** Docker · Docker Swarm · Traefik · Portainer · Jenkins · self-hosted OCI registry (Zot)
-- **Data:** PostgreSQL · SQL Server · MongoDB
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,react,vite,docker,jenkins,postgres,mongodb,linux,git" alt="Tech stack"/>
-</p>
+| Area | Stack |
+|---|---|
+| **Backend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,python,nodejs" height="40"/><br/>C# / .NET (ASP.NET Core) · Python · Node.js |
+| **Frontend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,ts,vite,astro,blazor" height="40"/><br/>React · TypeScript · Vite · Astro · Blazor |
+| **Automation** | <img src="https://go-skill-icons.vercel.app/api/icons?i=n8n,selenium,playwright,python" height="40"/><br/>RPA · n8n · Selenium · Playwright · workflow orchestration |
+| **AI** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,ollama,scikitlearn" height="40"/><br/>LLM integrations (Anthropic, OpenAI, Ollama) · ML with scikit-learn |
+| **AI-assisted dev** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claudecode,githubcopilot,kiro" height="40"/><br/>Claude Code · GitHub Copilot · Kiro |
+| **Infra & DevOps** | <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,portainer,rancher,jenkins,linux" height="40"/><br/>Docker · Docker Swarm · Traefik · Portainer · Rancher · Jenkins · self-hosted OCI registry (Zot) |
+| **Source Control & ALM** | <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,azuredevops" height="40"/><br/>Git · GitHub · Azure DevOps |
+| **Data** | <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver,mongodb" height="40"/><br/>PostgreSQL · SQL Server · MongoDB |
+| **Observability** | <img src="https://go-skill-icons.vercel.app/api/icons?i=grafana,datadog" height="40"/><br/>Grafana · Datadog |
+| **Code Quality** | <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube,pytest" height="40"/><br/>xUnit · pytest · SonarQube |
 
 ## ⭐ Featured projects
 

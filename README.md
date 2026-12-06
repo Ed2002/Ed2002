@@ -18,8 +18,8 @@
 - 🏢 **Tech Lead of the RPA team at [Havan](https://www.havan.com.br)**: I started the team from scratch and now lead 4 developers alongside a Product Owner.
 - 🗓️ **6+ years at Havan**, shipping internal products: fiscal inbound, corporate travel management, B2B product catalog, offers/promotions workflows and a process orchestration platform that runs Python (and other) jobs on dedicated machines.
 - 🎤 I give **internal talks on n8n** and workflow automation.
-- 🎓 B.Sc. in Computer Science at **UNIVALI** (expected 2027).
-
+- 🎓 B.Sc. in Computer Science at **[UNIVALI](https://www.univali.br)** (expected 2027).
+- 🏫 **IT Technician** (Técnico em Informática) from **[Instituto Federal Catarinense (IFC)](https://ifc.edu.br)**.
 
 ## 🛠️ What I work with
 

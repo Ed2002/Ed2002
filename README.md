@@ -28,7 +28,7 @@
 | **Backend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,python,nodejs" height="40"/><br/>C# / .NET (ASP.NET Core) · Python · Node.js |
 | **Frontend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,ts,vite,astro,blazor" height="40"/><br/>React · TypeScript · Vite · Astro · Blazor |
 | **Automation** | <img src="https://go-skill-icons.vercel.app/api/icons?i=n8n,selenium,playwright,python" height="40"/><br/>RPA · n8n · Selenium · Playwright · workflow orchestration |
-| **AI** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,ollama,scikitlearn" height="40"/><br/>LLM integrations (Anthropic, OpenAI, Ollama) · ML with scikit-learn |
+| **AI** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,gemini,ollama,scikitlearn" height="40"/><br/>LLM integrations (Anthropic, OpenAI, Google Gemini, Ollama) · ML with scikit-learn |
 | **AI-assisted dev** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claudecode,githubcopilot,kiro" height="40"/><br/>Claude Code · GitHub Copilot · Kiro |
 | **Infra & DevOps** | <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,portainer,rancher,jenkins,linux" height="40"/><br/>Docker · Docker Swarm · Traefik · Portainer · Rancher · Jenkins · self-hosted OCI registry (Zot) |
 | **Source Control & ALM** | <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,azuredevops" height="40"/><br/>Git · GitHub · Azure DevOps |

@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/eduardo-de-oliveira-duarte-497772205"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.eduardoduarte.com.br"><img src="https://img.shields.io/badge/Website-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://agencia.eduardoduarte.com.br"><img src="https://img.shields.io/badge/Agency-0EA5E9?style=for-the-badge&logo=rocket&logoColor=white" alt="Agency"/></a>
   <a href="https://medium.com/@eduardo_duarte"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 </p>
 
@@ -19,7 +18,6 @@
 - 🏢 **Tech Lead of the RPA team at [Havan](https://www.havan.com.br)**: I started the team from scratch and now lead 4 developers alongside a Product Owner.
 - 🗓️ **6+ years at Havan**, shipping internal products: fiscal inbound, corporate travel management, B2B product catalog, offers/promotions workflows and a process orchestration platform that runs Python (and other) jobs on dedicated machines.
 - 🎤 I give **internal talks on n8n** and workflow automation.
-- 🚀 I run **[EduardoDuarte](https://agencia.eduardoduarte.com.br)**, a solo studio building websites, custom systems and AI-powered automations for businesses worldwide.
 - 🎓 B.Sc. in Computer Science at **UNIVALI** (expected 2027).
 
 ## 🛠️ What I work with

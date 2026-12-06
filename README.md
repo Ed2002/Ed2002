@@ -22,11 +22,11 @@
 
 ## 🛠️ What I work with
 
-**Backend:** C# / .NET (ASP.NET Core) · Python · Node.js
-**Frontend:** React · TypeScript · Vite
-**Automation & AI:** RPA · n8n · LLM integrations (Anthropic, OpenAI, Ollama) · ML with scikit-learn
-**Infra & DevOps:** Docker · Docker Swarm · Traefik · Portainer · Jenkins · self-hosted OCI registry (Zot)
-**Data:** PostgreSQL · SQL Server · MongoDB
+- **Backend:** C# / .NET (ASP.NET Core) · Python · Node.js
+- **Frontend:** React · TypeScript · Vite
+- **Automation & AI:** RPA · n8n · LLM integrations (Anthropic, OpenAI, Ollama) · ML with scikit-learn
+- **Infra & DevOps:** Docker · Docker Swarm · Traefik · Portainer · Jenkins · self-hosted OCI registry (Zot)
+- **Data:** PostgreSQL · SQL Server · MongoDB
 
 <p>
   <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,react,vite,docker,jenkins,postgres,mongodb,linux,git" alt="Tech stack"/>

@@ -25,16 +25,16 @@
 
 | Area | Stack |
 |---|---|
-| **Backend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,python,nodejs" height="40"/><br/>C# / .NET (ASP.NET Core) · Python · Node.js |
-| **Frontend** | <img src="https://go-skill-icons.vercel.app/api/icons?i=react,ts,vite,astro,blazor" height="40"/><br/>React · TypeScript · Vite · Astro · Blazor |
-| **Automation** | <img src="https://go-skill-icons.vercel.app/api/icons?i=n8n,selenium,playwright,python" height="40"/><br/>RPA · n8n · Selenium · Playwright · workflow orchestration |
-| **AI** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,gemini,ollama,scikitlearn" height="40"/><br/>LLM integrations (Anthropic, OpenAI, Google Gemini, Ollama) · ML with scikit-learn |
-| **AI-assisted dev** | <img src="https://go-skill-icons.vercel.app/api/icons?i=claudecode,githubcopilot,kiro" height="40"/><br/>Claude Code · GitHub Copilot · Kiro |
-| **Infra & DevOps** | <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,portainer,rancher,jenkins,linux" height="40"/><br/>Docker · Docker Swarm · Traefik · Portainer · Rancher · Jenkins · self-hosted OCI registry (Zot) |
-| **Source Control & ALM** | <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,azuredevops" height="40"/><br/>Git · GitHub · Azure DevOps |
-| **Data** | <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,sqlserver,mongodb" height="40"/><br/>PostgreSQL · SQL Server · MongoDB |
-| **Observability** | <img src="https://go-skill-icons.vercel.app/api/icons?i=grafana,datadog" height="40"/><br/>Grafana · Datadog |
-| **Code Quality** | <img src="https://go-skill-icons.vercel.app/api/icons?i=sonarqube,pytest" height="40"/><br/>xUnit · pytest · SonarQube |
+| **Backend** | <img src="icons/cs.svg" alt="C#" height="40"/> <img src="icons/dotnet.svg" alt=".NET" height="40"/> <img src="icons/python.svg" alt="Python" height="40"/> <img src="icons/nodejs.svg" alt="Node.js" height="40"/><br/>C# / .NET (ASP.NET Core) · Python · Node.js |
+| **Frontend** | <img src="icons/react.svg" alt="React" height="40"/> <img src="icons/typescript.svg" alt="TypeScript" height="40"/> <img src="icons/vite.svg" alt="Vite" height="40"/> <img src="icons/astro.svg" alt="Astro" height="40"/> <img src="icons/blazor.svg" alt="Blazor" height="40"/><br/>React · TypeScript · Vite · Astro · Blazor |
+| **Automation** | <img src="icons/n8n.svg" alt="n8n" height="40"/> <img src="icons/selenium.svg" alt="Selenium" height="40"/> <img src="icons/playwright.svg" alt="Playwright" height="40"/> <img src="icons/python.svg" alt="Python" height="40"/><br/>RPA · n8n · Selenium · Playwright · workflow orchestration |
+| **AI** | <img src="icons/claude.svg" alt="Claude" height="40"/> <img src="icons/chatgpt.svg" alt="ChatGPT" height="40"/> <img src="icons/gemini.svg" alt="Google Gemini" height="40"/> <img src="icons/ollama.svg" alt="Ollama" height="40"/> <img src="icons/scikitlearn.svg" alt="scikit-learn" height="40"/><br/>LLM integrations (Anthropic, OpenAI, Google Gemini, Ollama) · ML with scikit-learn |
+| **AI-assisted dev** | <img src="icons/claudecode.svg" alt="Claude Code" height="40"/> <img src="icons/githubcopilot.svg" alt="GitHub Copilot" height="40"/> <img src="icons/kiro.svg" alt="Kiro" height="40"/><br/>Claude Code · GitHub Copilot · Kiro |
+| **Infra & DevOps** | <img src="icons/docker.svg" alt="Docker" height="40"/> <img src="icons/portainer.svg" alt="Portainer" height="40"/> <img src="icons/rancher.svg" alt="Rancher" height="40"/> <img src="icons/jenkins.svg" alt="Jenkins" height="40"/> <img src="icons/linux.svg" alt="Linux" height="40"/><br/>Docker · Docker Swarm · Traefik · Portainer · Rancher · Jenkins · self-hosted OCI registry (Zot) |
+| **Source Control & ALM** | <img src="icons/git.svg" alt="Git" height="40"/> <img src="icons/github.svg" alt="GitHub" height="40"/> <img src="icons/azuredevops.svg" alt="Azure DevOps" height="40"/><br/>Git · GitHub · Azure DevOps |
+| **Data** | <img src="icons/postgresql.svg" alt="PostgreSQL" height="40"/> <img src="icons/sqlserver.svg" alt="SQL Server" height="40"/> <img src="icons/mongodb.svg" alt="MongoDB" height="40"/><br/>PostgreSQL · SQL Server · MongoDB |
+| **Observability** | <img src="icons/grafana.svg" alt="Grafana" height="40"/> <img src="icons/datadog.svg" alt="Datadog" height="40"/><br/>Grafana · Datadog |
+| **Code Quality** | <img src="icons/sonarqube.svg" alt="SonarQube" height="40"/> <img src="icons/pytest.svg" alt="pytest" height="40"/><br/>xUnit · pytest · SonarQube |
 
 ## ⭐ Featured projects
 
@@ -54,4 +54,4 @@
 ## 📫 Let's talk
 
 Open to conversations about **technical leadership, automation/RPA and AI platforms**.
-Reach me on [LinkedIn](https://www.linkedin.com/in/eduardo-de-oliveira-duarte-497772205) or through [my website](https://www.eduardoduarte.com.br).
+Reach me on [LinkedIn](https://www.linkedin.com/in/eduardo-de-oliveira-duarte-497772205) or through [my website](https://www.eduardoduarte.com.br).
